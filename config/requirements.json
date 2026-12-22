@@ -1,0 +1,138 @@
+{
+ "source": "Trail Life Connect, Advancement > Badges & Awards (program Woodlands Trail), each branch: 'Branch Pin = Core Steps (N); Elective Steps (M); Hit the Trail (1)'. Read Dec 13, 2026 (https://www.traillifeconnect.com/advancement/badges). Branch Program Summary in the troop's 2026-2027 schedule shows the same core/elective/HTT counts.",
+ "rule_notes": [
+  "Steps 1..core_listed are core; higher numbers are electives (strict: an extra core step does not count as an elective).",
+  "One Hit the Trail (HTT1 or HTT2) per pin.",
+  "Two Family Home Activities may replace one missed Step or Hit the Trail per branch pin; no more than one per pin; Trail Guide approves (TLUSA doc 31836)."
+ ],
+ "branches": {
+  "Heritage": {
+   "core_listed": 4,
+   "core_needed": 2,
+   "electives_needed": 1,
+   "steps": [
+    "Christian Heritage",
+    "Flag Etiquette and History",
+    "Founding Fathers",
+    "My Family",
+    "My Community",
+    "Early America",
+    "National Symbols",
+    "Armed Forces",
+    "American Culture",
+    "My State",
+    "Elective 1",
+    "Elective 2"
+   ]
+  },
+  "Hobbies": {
+   "core_listed": 2,
+   "core_needed": 1,
+   "electives_needed": 2,
+   "steps": [
+    "General Hobbies - Year 1",
+    "General Hobbies - Year 2",
+    "Elective - Year 1 (1 of 2)",
+    "Elective - Year 1 (2 of 2)",
+    "Elective - Year 2 (1 of 2)",
+    "Elective - Year 2 (2 of 2)"
+   ]
+  },
+  "Life Skills": {
+   "core_listed": 6,
+   "core_needed": 3,
+   "electives_needed": 1,
+   "steps": [
+    "First Aid - Traumatic",
+    "First Aid - Medical",
+    "Map Skills",
+    "Personal Safety",
+    "Stewardship",
+    "Manners",
+    "Water Safety",
+    "Home Maintenance",
+    "Animal Care",
+    "Gardening",
+    "Indoor Cooking",
+    "Repairs",
+    "Elective 1",
+    "Elective 2"
+   ]
+  },
+  "Outdoor Skills": {
+   "core_listed": 6,
+   "core_needed": 3,
+   "electives_needed": 1,
+   "steps": [
+    "Ropes & Knots",
+    "Orienteering",
+    "Outdoor Cooking",
+    "Camping & Hiking",
+    "Edge Tools",
+    "Fire Safety",
+    "Fishing",
+    "Tread Lightly!",
+    "Tracking",
+    "Communication / Signaling",
+    "Elective 1",
+    "Elective 2"
+   ]
+  },
+  "Science & Technology": {
+   "core_listed": 4,
+   "core_needed": 2,
+   "electives_needed": 1,
+   "steps": [
+    "Know Your Environment",
+    "Science in Weather",
+    "Simple Tools and Machines",
+    "Astronomy",
+    "Rocketry",
+    "Ancient Weapons",
+    "Improvised Tools",
+    "Botany",
+    "Elective 1",
+    "Elective 2"
+   ]
+  },
+  "Sports & Fitness": {
+   "core_listed": 4,
+   "core_needed": 2,
+   "electives_needed": 1,
+   "steps": [
+    "Nutrition & Fitness - Year 1",
+    "Nutrition & Fitness - Year 2",
+    "Learn about Sports - Year 1",
+    "Learn about Sports - Year 2",
+    "Uncommon Sports",
+    "Soccer",
+    "Bowling",
+    "Swimming",
+    "Elective 1",
+    "Elective 2"
+   ]
+  },
+  "Values": {
+   "core_listed": 6,
+   "core_needed": 3,
+   "electives_needed": 1,
+   "steps": [
+    "Godly Values",
+    "Our Faith",
+    "Godly Citizenship",
+    "Service",
+    "Teamwork",
+    "Truthfulness / Integrity",
+    "Courage",
+    "Obedience",
+    "Righteousness",
+    "Wisdom",
+    "Dedication",
+    "Repentance",
+    "Respect Life",
+    "Elective 1",
+    "Elective 2"
+   ]
+  }
+ }
+}

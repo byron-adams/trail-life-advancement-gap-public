@@ -1,0 +1,389 @@
+{
+ "source": "SYNTHETIC test list (not Trail Life text)",
+ "levels": {
+  "Fox": {
+   "Heritage": [
+    {
+     "n": 1,
+     "text": "Synthetic Heritage activity 1 for Foxs. Do it together at home."
+    },
+    {
+     "n": 2,
+     "text": "Synthetic Heritage activity 2 for Foxs. Do it together at home."
+    },
+    {
+     "n": 3,
+     "text": "Synthetic Heritage activity 3 for Foxs. Do it together at home."
+    },
+    {
+     "n": 4,
+     "text": "Synthetic Heritage activity 4 for Foxs. Do it together at home."
+    }
+   ],
+   "Hobbies": [
+    {
+     "n": 1,
+     "text": "Synthetic Hobbies activity 1 for Foxs. Do it together at home."
+    },
+    {
+     "n": 2,
+     "text": "Synthetic Hobbies activity 2 for Foxs. Do it together at home."
+    },
+    {
+     "n": 3,
+     "text": "Synthetic Hobbies activity 3 for Foxs. Do it together at home."
+    },
+    {
+     "n": 4,
+     "text": "Synthetic Hobbies activity 4 for Foxs. Do it together at home."
+    }
+   ],
+   "Life Skills": [
+    {
+     "n": 1,
+     "text": "Synthetic Life Skills activity 1 for Foxs. Do it together at home."
+    },
+    {
+     "n": 2,
+     "text": "Synthetic Life Skills activity 2 for Foxs. Do it together at home."
+    },
+    {
+     "n": 3,
+     "text": "Synthetic Life Skills activity 3 for Foxs. Do it together at home."
+    },
+    {
+     "n": 4,
+     "text": "Synthetic Life Skills activity 4 for Foxs. Do it together at home."
+    }
+   ],
+   "Outdoor Skills": [
+    {
+     "n": 1,
+     "text": "Synthetic Outdoor Skills activity 1 for Foxs. Do it together at home."
+    },
+    {
+     "n": 2,
+     "text": "Synthetic Outdoor Skills activity 2 for Foxs. Do it together at home."
+    },
+    {
+     "n": 3,
+     "text": "Synthetic Outdoor Skills activity 3 for Foxs. Do it together at home."
+    },
+    {
+     "n": 4,
+     "text": "Synthetic Outdoor Skills activity 4 for Foxs. Do it together at home."
+    }
+   ],
+   "Science & Technology": [
+    {
+     "n": 1,
+     "text": "Synthetic Science & Technology activity 1 for Foxs. Do it together at home."
+    },
+    {
+     "n": 2,
+     "text": "Synthetic Science & Technology activity 2 for Foxs. Do it together at home."
+    },
+    {
+     "n": 3,
+     "text": "Synthetic Science & Technology activity 3 for Foxs. Do it together at home."
+    },
+    {
+     "n": 4,
+     "text": "Synthetic Science & Technology activity 4 for Foxs. Do it together at home."
+    }
+   ],
+   "Sports & Fitness": [
+    {
+     "n": 1,
+     "text": "Synthetic Sports & Fitness activity 1 for Foxs. Do it together at home."
+    },
+    {
+     "n": 2,
+     "text": "Synthetic Sports & Fitness activity 2 for Foxs. Do it together at home."
+    },
+    {
+     "n": 3,
+     "text": "Synthetic Sports & Fitness activity 3 for Foxs. Do it together at home."
+    },
+    {
+     "n": 4,
+     "text": "Synthetic Sports & Fitness activity 4 for Foxs. Do it together at home."
+    }
+   ],
+   "Values": [
+    {
+     "n": 1,
+     "text": "Synthetic Values activity 1 for Foxs. Do it together at home."
+    },
+    {
+     "n": 2,
+     "text": "Synthetic Values activity 2 for Foxs. Do it together at home."
+    },
+    {
+     "n": 3,
+     "text": "Synthetic Values activity 3 for Foxs. Do it together at home."
+    },
+    {
+     "n": 4,
+     "text": "Synthetic Values activity 4 for Foxs. Do it together at home."
+    }
+   ]
+  },
+  "Hawk": {
+   "Heritage": [
+    {
+     "n": 1,
+     "text": "Synthetic Heritage activity 1 for Hawks. Do it together at home."
+    },
+    {
+     "n": 2,
+     "text": "Synthetic Heritage activity 2 for Hawks. Do it together at home."
+    },
+    {
+     "n": 3,
+     "text": "Synthetic Heritage activity 3 for Hawks. Do it together at home."
+    },
+    {
+     "n": 4,
+     "text": "Synthetic Heritage activity 4 for Hawks. Do it together at home."
+    }
+   ],
+   "Hobbies": [
+    {
+     "n": 1,
+     "text": "Synthetic Hobbies activity 1 for Hawks. Do it together at home."
+    },
+    {
+     "n": 2,
+     "text": "Synthetic Hobbies activity 2 for Hawks. Do it together at home."
+    },
+    {
+     "n": 3,
+     "text": "Synthetic Hobbies activity 3 for Hawks. Do it together at home."
+    },
+    {
+     "n": 4,
+     "text": "Synthetic Hobbies activity 4 for Hawks. Do it together at home."
+    }
+   ],
+   "Life Skills": [
+    {
+     "n": 1,
+     "text": "Synthetic Life Skills activity 1 for Hawks. Do it together at home."
+    },
+    {
+     "n": 2,
+     "text": "Synthetic Life Skills activity 2 for Hawks. Do it together at home."
+    },
+    {
+     "n": 3,
+     "text": "Synthetic Life Skills activity 3 for Hawks. Do it together at home."
+    },
+    {
+     "n": 4,
+     "text": "Synthetic Life Skills activity 4 for Hawks. Do it together at home."
+    }
+   ],
+   "Outdoor Skills": [
+    {
+     "n": 1,
+     "text": "Synthetic Outdoor Skills activity 1 for Hawks. Do it together at home."
+    },
+    {
+     "n": 2,
+     "text": "Synthetic Outdoor Skills activity 2 for Hawks. Do it together at home."
+    },
+    {
+     "n": 3,
+     "text": "Synthetic Outdoor Skills activity 3 for Hawks. Do it together at home."
+    },
+    {
+     "n": 4,
+     "text": "Synthetic Outdoor Skills activity 4 for Hawks. Do it together at home."
+    }
+   ],
+   "Science & Technology": [
+    {
+     "n": 1,
+     "text": "Synthetic Science & Technology activity 1 for Hawks. Do it together at home."
+    },
+    {
+     "n": 2,
+     "text": "Synthetic Science & Technology activity 2 for Hawks. Do it together at home."
+    },
+    {
+     "n": 3,
+     "text": "Synthetic Science & Technology activity 3 for Hawks. Do it together at home."
+    },
+    {
+     "n": 4,
+     "text": "Synthetic Science & Technology activity 4 for Hawks. Do it together at home."
+    }
+   ],
+   "Sports & Fitness": [
+    {
+     "n": 1,
+     "text": "Synthetic Sports & Fitness activity 1 for Hawks. Do it together at home."
+    },
+    {
+     "n": 2,
+     "text": "Synthetic Sports & Fitness activity 2 for Hawks. Do it together at home."
+    },
+    {
+     "n": 3,
+     "text": "Synthetic Sports & Fitness activity 3 for Hawks. Do it together at home."
+    },
+    {
+     "n": 4,
+     "text": "Synthetic Sports & Fitness activity 4 for Hawks. Do it together at home."
+    }
+   ],
+   "Values": [
+    {
+     "n": 1,
+     "text": "Synthetic Values activity 1 for Hawks. Do it together at home."
+    },
+    {
+     "n": 2,
+     "text": "Synthetic Values activity 2 for Hawks. Do it together at home."
+    },
+    {
+     "n": 3,
+     "text": "Synthetic Values activity 3 for Hawks. Do it together at home."
+    },
+    {
+     "n": 4,
+     "text": "Synthetic Values activity 4 for Hawks. Do it together at home."
+    }
+   ]
+  },
+  "Mountain Lion": {
+   "Heritage": [
+    {
+     "n": 1,
+     "text": "Synthetic Heritage activity 1 for Mountain Lions. Do it together at home."
+    },
+    {
+     "n": 2,
+     "text": "Synthetic Heritage activity 2 for Mountain Lions. Do it together at home."
+    },
+    {
+     "n": 3,
+     "text": "Synthetic Heritage activity 3 for Mountain Lions. Do it together at home."
+    },
+    {
+     "n": 4,
+     "text": "Synthetic Heritage activity 4 for Mountain Lions. Do it together at home."
+    }
+   ],
+   "Hobbies": [
+    {
+     "n": 1,
+     "text": "Synthetic Hobbies activity 1 for Mountain Lions. Do it together at home."
+    },
+    {
+     "n": 2,
+     "text": "Synthetic Hobbies activity 2 for Mountain Lions. Do it together at home."
+    },
+    {
+     "n": 3,
+     "text": "Synthetic Hobbies activity 3 for Mountain Lions. Do it together at home."
+    },
+    {
+     "n": 4,
+     "text": "Synthetic Hobbies activity 4 for Mountain Lions. Do it together at home."
+    }
+   ],
+   "Life Skills": [
+    {
+     "n": 1,
+     "text": "Synthetic Life Skills activity 1 for Mountain Lions. Do it together at home."
+    },
+    {
+     "n": 2,
+     "text": "Synthetic Life Skills activity 2 for Mountain Lions. Do it together at home."
+    },
+    {
+     "n": 3,
+     "text": "Synthetic Life Skills activity 3 for Mountain Lions. Do it together at home."
+    },
+    {
+     "n": 4,
+     "text": "Synthetic Life Skills activity 4 for Mountain Lions. Do it together at home."
+    }
+   ],
+   "Outdoor Skills": [
+    {
+     "n": 1,
+     "text": "Synthetic Outdoor Skills activity 1 for Mountain Lions. Do it together at home."
+    },
+    {
+     "n": 2,
+     "text": "Synthetic Outdoor Skills activity 2 for Mountain Lions. Do it together at home."
+    },
+    {
+     "n": 3,
+     "text": "Synthetic Outdoor Skills activity 3 for Mountain Lions. Do it together at home."
+    },
+    {
+     "n": 4,
+     "text": "Synthetic Outdoor Skills activity 4 for Mountain Lions. Do it together at home."
+    }
+   ],
+   "Science & Technology": [
+    {
+     "n": 1,
+     "text": "Synthetic Science & Technology activity 1 for Mountain Lions. Do it together at home."
+    },
+    {
+     "n": 2,
+     "text": "Synthetic Science & Technology activity 2 for Mountain Lions. Do it together at home."
+    },
+    {
+     "n": 3,
+     "text": "Synthetic Science & Technology activity 3 for Mountain Lions. Do it together at home."
+    },
+    {
+     "n": 4,
+     "text": "Synthetic Science & Technology activity 4 for Mountain Lions. Do it together at home."
+    }
+   ],
+   "Sports & Fitness": [
+    {
+     "n": 1,
+     "text": "Synthetic Sports & Fitness activity 1 for Mountain Lions. Do it together at home."
+    },
+    {
+     "n": 2,
+     "text": "Synthetic Sports & Fitness activity 2 for Mountain Lions. Do it together at home."
+    },
+    {
+     "n": 3,
+     "text": "Synthetic Sports & Fitness activity 3 for Mountain Lions. Do it together at home."
+    },
+    {
+     "n": 4,
+     "text": "Synthetic Sports & Fitness activity 4 for Mountain Lions. Do it together at home."
+    }
+   ],
+   "Values": [
+    {
+     "n": 1,
+     "text": "Synthetic Values activity 1 for Mountain Lions. Do it together at home."
+    },
+    {
+     "n": 2,
+     "text": "Synthetic Values activity 2 for Mountain Lions. Do it together at home."
+    },
+    {
+     "n": 3,
+     "text": "Synthetic Values activity 3 for Mountain Lions. Do it together at home."
+    },
+    {
+     "n": 4,
+     "text": "Synthetic Values activity 4 for Mountain Lions. Do it together at home."
+    }
+   ]
+  }
+ }
+}

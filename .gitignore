@@ -1,0 +1,21 @@
+# Personal data and generated output: never commit
+data/
+output/
+output-test/
+*.csv
+!tests/sample/*.csv
+config/settings.ini
+*.ini
+!config/settings.example.ini
+!tests/sample/settings.ini
+fha.json
+!tests/sample/fha.json
+*.html
+*.pdf
+*.txt
+!requirements.txt
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc

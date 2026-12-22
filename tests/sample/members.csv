@@ -1,0 +1,5 @@
+#,Last Name,First Name,Nickname,Youth,Role,Email,Adult Cc Email,Current Level
+1,Testman,Alpha,,Y,Trailman,alpha.kid@example.com,parent.testman@example.com,Fox
+2,Sampleton,Bravo,Bee,Y,Trailman,bravo.kid@example.com,mom.sampleton@example.com,Hawk
+3,Fictus,Charlie,,Y,Trailman,charlie.kid@example.com,dad.fictus@example.com,Mountain Lion
+4,Navman,Echo,,Y,Trailman,echo@example.com,p.navman@example.com,Navigator
